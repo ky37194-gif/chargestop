@@ -45,6 +45,6 @@ if('serviceWorker' in navigator&&'PushManager' in window&&!(k&&local))(async()=>
   }catch(e){off();$('vw').textContent='This browser did not allow sound. Try again. ('+e.name+')'}};
  wait.onpause=()=>{if(on&&!left){off();$('vw').textContent='Voice was turned off because another app took over the sound.'}};
  document.addEventListener('visibilitychange',awake);
- navigator.serviceWorker.addEventListener('message',e=>{if(!on||!e.data||!e.data.unplug)return;text('Your headset is charged. Unplug it.','Stop');speak(6).catch(()=>{$('vw').textContent='The phone blocked the voice.'})});
+ navigator.serviceWorker.addEventListener('message',e=>{if(!on||!e.data||!e.data.unplug)return;text('Your headset is charged. Unplug it.','Stop');speak(3).catch(()=>{$('vw').textContent='The phone blocked the voice.'})});
  idle();$('v').hidden=false})();
 </script></body></html>
